@@ -4,13 +4,13 @@
 
 # Numerical Methods and Implementation #
 
-# Verification, Validation, and Performance #
+# Verification and Validation #
 
 ## Basic Verification Cases ##
 
 ## Comprehensive Validations ##
 
-## Parallel Performance ##
+# Parallel Performance #
 
 # Applications #
 
