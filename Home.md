@@ -1,7 +1,7 @@
 Welcome to the sediFoam wiki!
 
 # Highlight of Capabilities #
-
+[[Highlights-of-Capabilities]]
 # Mathematical Model #
 
 # Numerical Methods and Implementation #
