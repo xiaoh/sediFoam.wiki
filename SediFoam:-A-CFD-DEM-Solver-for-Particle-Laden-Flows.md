@@ -1,11 +1,21 @@
-# Highlight of Capabilities
+# Highlight of Capabilities #
 
-# Mathematical Model
+# Mathematical Model #
 
-# Numerical Methods and Implementation
+# Numerical Methods and Implementation #
 
-# Verification, Validation, and Performance
+# Verification, Validation, and Performance #
 
-# Applications
+## Basic Verification Cases ##
+
+## Comprehensive Validations ##
+
+## Parallel Performance ##
+
+# Applications #
+
+## Fluidized Bed
+## Sediment Transport
+## Flocculation and Sedimentation
 
 # Latest Development and Applications
