@@ -1,6 +1,7 @@
 How to compile:
 
 The CFD-DEM solver lammpsFoam would be successfully installed on a machine with OpenFOAM and LAMMPS. Here are the steps to compile it on your linux machine:
+
 1. The current version of lammpsFoam is supported by OpenFOAM 2.3.0, 2.3.x, and 2.4.0. The version of the LAMMPS is lamps-1Feb14.
 2. Copy all the files in "InterfaceToLammps" folder to "lammps-1Feb14/src" (you can also create a soft link for each file).
 3. Copy all the files in "InterfaceToLammps/MAKE" folder to "lammps-1Feb14/src/MAKE" (you can also create soft link of the files).
