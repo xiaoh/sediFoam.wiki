@@ -1,5 +1,7 @@
 Welcome to the sediFoam wiki!
 
+1. [[How to compile?]]
+
 1. [[Highlights-of-Capabilities]]
 
 1. [[Mathematical Model]]
