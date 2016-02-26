@@ -1,4 +1,4 @@
-# Instruction to comple#
+# Instructions to compile#
 
 The CFD-DEM solver lammpsFoam would be successfully installed on a machine with OpenFOAM and LAMMPS. Here are the steps to compile it on your linux machine:
 
