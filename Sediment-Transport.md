@@ -2,6 +2,10 @@
 
 ![Imgur](http://i.imgur.com/hiuYmJY.gif)
 
+- Dune formation (top view; color indicates elevation of the particles)
+
+![Imgur](http://i.imgur.com/Ugunodk.gif)
+
 - Low velocity ('flat bed in motion')
 ![low velocity](http://imgur.com/Z85rAOf.gif)
 
