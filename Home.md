@@ -4,9 +4,7 @@ Welcome to the sediFoam wiki!
 
 1. [[Highlights-of-Capabilities]]
 
-1. [[Mathematical Model]]
-
-1. [[Numerical Methods and Implementation]]
+1. [[Mathematical Model and Numerical Methods]]
 
 1. [[Verification and Validation]]
     * [[Basic Verification Cases]]
@@ -14,7 +12,7 @@ Welcome to the sediFoam wiki!
 
 1. Parallel Performance
 
-1. Applications
+1. Example Applications
     * [[Fluidized Bed]]
     * [[Sediment Transport]]
     * [[Flocculation and Sedimentation]]
