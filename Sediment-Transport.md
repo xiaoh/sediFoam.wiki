@@ -1,9 +1,8 @@
 - Suspended sediment transport
-![Imgur](http://i.imgur.com/HPEQzdYh.gif)
 
-Trajectories of selected particles at three different velocities:
+[Imgur](http://i.imgur.com/hiuYmJY.gif)
 
-- Low velocity
+- Low velocity ('flat bed in motion')
 ![low velocity](http://imgur.com/Z85rAOf.gif)
 
 - Median velocity
