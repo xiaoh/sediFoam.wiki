@@ -1,6 +1,6 @@
 - Suspended sediment transport
 
-[Imgur](http://i.imgur.com/hiuYmJY.gif)
+![Imgur](http://i.imgur.com/hiuYmJY.gif)
 
 - Low velocity ('flat bed in motion')
 ![low velocity](http://imgur.com/Z85rAOf.gif)
