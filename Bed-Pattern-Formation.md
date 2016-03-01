@@ -8,4 +8,4 @@
 
 - Dune generation by current
 
-[![dune generation](http://img.youtube.com/vi/MtJ-Jp3EY2o/0.jpg)](https://www.youtube.com/watch?v=MtJ-Jp3EY2o)
+![Dune generation](http://i.imgur.com/oK2eGii.gif)
