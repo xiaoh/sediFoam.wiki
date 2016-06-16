@@ -14,7 +14,7 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 
 5. Go back to the `lammps-1Feb14/src` folder. Use command `make shanghailinux` to generate an executable file named `lmp_shanghailinux` in this folder. It may take 10 to 30 minutes. 
 
-(In the case of error "No target to make Makefile.lammps", change Makefile.package.settings to your system. This should have been done by some automatic script).
+(In the case of error "No target to make Makefile.lammps", change Makefile.package.settings to your system. This should have been done by some automatic script. For some reason, my lammps didn't do it.).
 
 6. Stay at `lammps-1Feb14/src` folder. Use command `make makeshlib` to generate a new `Makefile.shlib` file.
 
