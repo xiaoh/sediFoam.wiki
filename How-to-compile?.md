@@ -10,7 +10,7 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 
 3. Copy all the files in `InterfaceToLammps/MAKE` folder to `lammps-1Feb14/src/MAKE` (you can also create soft link of the files).
 
-4.  Change to the `lammps-1Feb14/src` folder. Use command `make yes-granular` to install the `granular` package of LAMMPS. Add `space`, `manybody`, `molecule`, `fld`, `rigid`, `misc` as well in a similar way.
+4.  Change to the `lammps-1Feb14/src` folder. Use command `make yes-granular` to install the `granular` package of LAMMPS. Add `space`, `manybody`, `molecule`, `fld`, `rigid`, `misc` as well in a similar way. (Note: packages of space and fld might not be found in newer version of lammps. Use command 'make no-USER-QUIP' if error message "*** Environment variable QUIP_ROOT must be set..  Stop." occurs.)
 
 5. Go back to the `lammps-1Feb14/src` folder. Use command `make shanghailinux` to generate an executable file named `lmp_shanghailinux` in this folder. It may take 10 to 30 minutes.
 
