@@ -27,6 +27,7 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 11. Stay at the same directory. Use command `wmake` to compile the lammpsFoam solver.
 
 Some common errors:
+
 Step 4:
 Note: packages of space and fld might not be found in the newer version of lammps. Use command 'make no-USER-QUIP' if error message "*** Environment variable QUIP_ROOT must be set..  Stop." occurs.
 
