@@ -33,3 +33,6 @@ Note: packages of space and fld might not be found in the newer version of lammp
 
 Step 5:
 In the case of error "No target to make Makefile.lammps", change Makefile.package.settings to your system. This should have been done by some automatic script. For some reason, my lammps didn't do it. For error "../compute_smd_tlsph_defgrad.cpp:39:23: fatal error: Eigen/Eigen: No such file or directory #include <Eigen/Eigen>",
+
+Step 6:
+If error, try command "make shanghailinux mode=shlib instead".
