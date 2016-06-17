@@ -35,4 +35,7 @@ Step 5:
 In the case of error "No target to make Makefile.lammps", change Makefile.package.settings to your system. This should have been done by some automatic script. For some reason, my lammps didn't do it. For error "../compute_smd_tlsph_defgrad.cpp:39:23: fatal error: Eigen/Eigen: No such file or directory #include <Eigen/Eigen>",
 
 Step 6:
-If error, try command "make shanghailinux mode=shlib instead".
+If error, try command "make shanghailinux mode=shlib" instead.
+
+Step 9:
+Alternatively, use "ln -s PREVIOUS_DIRECTORY/liblammps_shanghailinux.so liblammps.so". This may solve the problem of Cannot open 
