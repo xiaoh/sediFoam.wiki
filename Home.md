@@ -18,4 +18,4 @@ Welcome to the sediFoam wiki!
     * [[Flocculation and Sedimentation]]
 
 1. [[Latest Development]]
-1. Some notes on the new version of LAMMPS (after Feb 2014)
+1. [[Some notes on the new version of LAMMPS (after Feb 2014)]]
