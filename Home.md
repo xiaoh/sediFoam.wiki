@@ -12,7 +12,7 @@ Welcome to the sediFoam wiki!
 
 1. Parallel Performance
 
-1. Example Applications
+1. [[Example Applications]]
     * [[Fluidized Bed]]
     * [[Sediment Transport]]
     * [[Flocculation and Sedimentation]]
