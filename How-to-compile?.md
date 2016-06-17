@@ -38,4 +38,4 @@ Step 6:
 If error, try command "make shanghailinux mode=shlib" instead.
 
 Step 9:
-Alternatively, use "ln -s PREVIOUS_DIRECTORY/liblammps_shanghailinux.so liblammps.so". This may solve the problem of Cannot open 
+Alternatively, use "ln -s PREVIOUS_DIRECTORY/liblammps_shanghailinux.so liblammps.so". This may solve the problem of "lammpsFoam: error while loading shared libraries: liblammps.so: cannot open shared object file: No such file or directory".
