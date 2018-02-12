@@ -16,7 +16,7 @@ Welcome to the sediFoam wiki!
     * [[Fluidized Bed]]
     * [[Sediment Transport]]
     * [[Flocculation and Sedimentation]]
-    * [[Particle-laden Jets and Plumes]]
+    * [Particle Laden Jets and Plumes in Stratified Water Environment](https://github.com/xiaoh/sediFoam/wiki/Particle-Laden-Jets-and-Plumes-in-Stratified-Water-Environment)
 
 1. [[Latest Development]]
 1. [[Some notes on the new version of LAMMPS (after Feb 2014)]]
