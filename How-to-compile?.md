@@ -10,7 +10,7 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 
 3. Copy all the files in `InterfaceToLammps/MAKE` folder to `lammps-1Feb14/src/MAKE` (you can also create soft link of the files).
 
-4.  Change to the `lammps-1Feb14/src` folder. Use command `make yes-granular` to install the `granular` package of LAMMPS. Add `space`, `manybody`, `molecule`, `fld`, `rigid`, `misc` as well in a similar way. 
+4.  Change to the `lammps-1Feb14/src` folder. Use command `make yes-granular` to install the `granular` package of LAMMPS. Add `kspace`, `manybody`, `molecule`, `fld`, `rigid`, `misc` as well in a similar way. 
 
 5. Go back to the `lammps-1Feb14/src` folder. Use command `make shanghailinux` to generate an executable file named `lmp_shanghailinux` in this folder. It may take 10 to 30 minutes.
 
@@ -20,7 +20,7 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 
 8. Change to `$FOAM_USER_LIBBIN` and make a soft link of `liblammps_shanghailinux.so` generated in previous step. The command is: `ln -s PREVIOUS_DIRECTORY/liblammps_shanghailinux.so .`, replace PREVIOUS_DIRECTORY with the FULL directory of the `lmp_shanghailinux.so`.
 
-9. Change to `LammpsFoam` folder. Use command `wmake libso dragModels` to compile the drag models. Use command `wmake libso chPressureGrad` to compile the pressure gradient for channel flow. Use command `wmake libso lammpsFoamTurbulenceModels` to compile the turbulent models for lammpsFoam.
+9. Change to `lammpsFoam` folder. Use command `wmake libso dragModels` to compile the drag models. Use command `wmake libso chPressureGrad` to compile the pressure gradient for channel flow. Use command `wmake libso lammpsFoamTurbulenceModels` to compile the turbulent models for lammpsFoam.
 
 10. Change to `lammpsFoam/Make` folder. Choose the file named `options-*-openmpi` (* is the name of operating system (OS)) according to your own OS and rename it as the file named `options`. (For example, if your OS is ubuntu, rename the file `options-ubuntu-openmpi` as `options`) Then, you should modify the first line which represents the path of `lammps/src` directory in the `options` file. Default path is `LAMMPS_DIR = ../lammps-1Feb14/src`, you should replace `../lammps-1Feb14` with the path where you installed your own lammps package and the correct version name of your lammps package.
 
