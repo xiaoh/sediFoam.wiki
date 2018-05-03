@@ -26,10 +26,12 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 
 11. Stay at the same directory. Use command `wmake` to compile the lammpsFoam solver.
 
-Some common errors:
+
+
+The following comments may be useful for some common errors (need some tests):
 
 Step 4:
-Note: packages of space and fld might not be found in the newer version of lammps. Use command 'make no-USER-QUIP' if error message "*** Environment variable QUIP_ROOT must be set..  Stop." occurs.
+Note: packages of kspace and fld might not be found in the newer version of lammps. Use command 'make no-USER-QUIP' if error message "*** Environment variable QUIP_ROOT must be set..  Stop." occurs.
 
 Step 5:
 In the case of error "No target to make Makefile.lammps", change Makefile.package.settings to your system. This should have been done by some automatic script. For some reason, my lammps didn't do it. For error "../compute_smd_tlsph_defgrad.cpp:39:23: fatal error: Eigen/Eigen: No such file or directory #include <Eigen/Eigen>",
