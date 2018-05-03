@@ -4,7 +4,7 @@ The CFD-DEM solver lammpsFoam would be successfully installed on a machine with 
 
 
 
-1. The current version of lammpsFoam is supported by OpenFOAM 2.3.0, 2.3.x, and 2.4.0. The version of the LAMMPS is lamps-1Feb14.
+1. The current version of lammpsFoam is supported by OpenFOAM 2.3.0, 2.3.x, and 2.4.0. The version of the LAMMPS is lamps-1Feb14. 
 
 2. Copy all the files in `InterfaceToLammps` folder to `lammps-1Feb14/src` (you can also create a soft link for each file).
 
@@ -40,7 +40,7 @@ Step 6:
 If error, try command "make shanghailinux mode=shlib" instead.
 
 Step 7:
-After step 6, you can skip this step.
+After step 6, you can skip this step. (Rui: I think you can skip this step ONLY if you try "make shanghailinux mode=shlib" command in the previous step.)
 
 Step 8:
 Alternatively, use "ln -s PREVIOUS_DIRECTORY/liblammps_shanghailinux.so liblammps.so". This may solve the problem of "lammpsFoam: error while loading shared libraries: liblammps.so: cannot open shared object file: No such file or directory".
